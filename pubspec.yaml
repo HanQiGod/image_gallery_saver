@@ -1,6 +1,6 @@
 name: image_gallery_saver_plus
 description: A flutter plugin for save image to gallery, iOS need to add the following keys to your Info.plist file.
-version: 1.0.0
+version: 4.0.2
 homepage: https://github.com/HanQiGod/image_gallery_saver
 
 environment:
