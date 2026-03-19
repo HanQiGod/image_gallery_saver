@@ -2,13 +2,13 @@
 # To learn more about a Podspec see http://guides.cocoapods.org/syntax/podspec.html
 #
 Pod::Spec.new do |s|
-  s.name             = 'image_gallery_saver'
-  s.version          = '2.0.2'
-  s.summary          = 'A new flutter plugin project.'
+  s.name             = 'image_gallery_saver_plus'
+  s.version          = '4.0.2'
+  s.summary          = 'A Flutter plugin for saving images and files to the gallery.'
   s.description      = <<-DESC
-A new flutter plugin project.
+A Flutter plugin for saving images and files to the gallery.
                        DESC
-  s.homepage         = 'http://example.com'
+  s.homepage         = 'https://github.com/HanQiGod/image_gallery_saver'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
@@ -20,4 +20,3 @@ A new flutter plugin project.
   s.swift_version = '5.0'
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'VALID_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
 end
-
